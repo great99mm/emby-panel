@@ -1,0 +1,8 @@
+{
+  "upstream_repo": "great99mm/embyproxcent",
+  "upstream_sha": "cce6fe72154c014082f3984d0d2ec8a9cd1d382b",
+  "upstream_short_sha": "cce6fe7",
+  "upstream_message": "feat: 支持面板在线检查升级、推流机自动拉取二进制并调整默认配额与缓存 TTL",
+  "upstream_date": "2026-12-04T07:47:02+08:00",
+  "synced_at": "2026-12-03T23:47:34Z"
+}
