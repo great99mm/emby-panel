@@ -1,8 +1,8 @@
 {
   "upstream_repo": "great99mm/embyproxcent",
-  "upstream_sha": "ddda72c8a8dd5e0df48687d5f3fca40e2e20e189",
-  "upstream_short_sha": "ddda72c",
-  "upstream_message": "feat: 自动识别面板与网关部署仓库，免手动填写即可检查与在线升级",
-  "upstream_date": "2026-12-04T09:04:30+08:00",
-  "synced_at": "2026-12-04T01:04:33Z"
+  "upstream_sha": "dd3970d9feb4a75b343f4cb2090a20225ae85024",
+  "upstream_short_sha": "dd3970d",
+  "upstream_message": "fix: 移除 example.com 默认占位邮箱、重跑自动清理坏邮箱并拦截 TXT 获取失败",
+  "upstream_date": "2026-12-04T09:13:50+08:00",
+  "synced_at": "2026-12-04T01:13:52Z"
 }
