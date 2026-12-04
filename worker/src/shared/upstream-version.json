@@ -1,8 +1,8 @@
 {
   "upstream_repo": "great99mm/embyproxcent",
-  "upstream_sha": "9cba6737b813aa3f940b9939cea83286405b9819",
-  "upstream_short_sha": "9cba673",
-  "upstream_message": "fix: 无 Token 检查更新改为公开 Atom 源，避免 CF Workers 共享 IP 触发 GitHub 403 限流",
-  "upstream_date": "2026-12-04T08:43:53+08:00",
-  "synced_at": "2026-12-04T00:43:56Z"
+  "upstream_sha": "ddda72c8a8dd5e0df48687d5f3fca40e2e20e189",
+  "upstream_short_sha": "ddda72c",
+  "upstream_message": "feat: 自动识别面板与网关部署仓库，免手动填写即可检查与在线升级",
+  "upstream_date": "2026-12-04T09:04:30+08:00",
+  "synced_at": "2026-12-04T01:04:33Z"
 }
