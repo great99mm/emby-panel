@@ -1,8 +1,8 @@
 {
   "upstream_repo": "great99mm/embyproxcent",
-  "upstream_sha": "d849a0dad28218905ea4cfb294c45808f6acfe8c",
-  "upstream_short_sha": "d849a0d",
-  "upstream_message": "feat: 为推流机新增日流量限制配置、双维度熔断与每日自动清零",
-  "upstream_date": "2026-12-04T08:29:13+08:00",
-  "synced_at": "2026-12-04T00:29:16Z"
+  "upstream_sha": "9cba6737b813aa3f940b9939cea83286405b9819",
+  "upstream_short_sha": "9cba673",
+  "upstream_message": "fix: 无 Token 检查更新改为公开 Atom 源，避免 CF Workers 共享 IP 触发 GitHub 403 限流",
+  "upstream_date": "2026-12-04T08:43:53+08:00",
+  "synced_at": "2026-12-04T00:43:56Z"
 }
